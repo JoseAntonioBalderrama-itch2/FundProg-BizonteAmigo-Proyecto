@@ -1,0 +1,266 @@
+{
+  "alimentos": [
+    {
+      "id": "manzana",
+      "nombre": "Manzana",
+      "categoria": "Saludables",
+      "precio": 15,
+      "hambre": 10.0,
+      "salud": 8.0,
+      "diversion": 2.0,
+      "energia": 2.0,
+      "exp": 12,
+      "tipo": "sano",
+      "imagen": "manzana.png"
+    },
+    {
+      "id": "zanahoria",
+      "nombre": "Zanahoria",
+      "categoria": "Saludables",
+      "precio": 12,
+      "hambre": 9.0,
+      "salud": 7.0,
+      "diversion": 1.0,
+      "energia": 3.0,
+      "exp": 11,
+      "tipo": "sano",
+      "imagen": "zanahoria.png"
+    },
+    {
+      "id": "brocoli",
+      "nombre": "Brocoli",
+      "categoria": "Saludables",
+      "precio": 14,
+      "hambre": 11.0,
+      "salud": 9.0,
+      "diversion": 0.0,
+      "energia": 2.0,
+      "exp": 13,
+      "tipo": "sano",
+      "imagen": "brocoli.png"
+    },
+    {
+      "id": "platano",
+      "nombre": "Platano",
+      "categoria": "Saludables",
+      "precio": 16,
+      "hambre": 13.0,
+      "salud": 6.0,
+      "diversion": 3.0,
+      "energia": 5.0,
+      "exp": 12,
+      "tipo": "sano",
+      "imagen": "platano.png"
+    },
+    {
+      "id": "hamburguesa",
+      "nombre": "Hamburguesa",
+      "categoria": "Comida Rapida",
+      "precio": 35,
+      "hambre": 32.0,
+      "salud": -3.0,
+      "diversion": 5.0,
+      "energia": 4.0,
+      "exp": 5,
+      "tipo": "rapida",
+      "imagen": "hamburguesa.png"
+    },
+    {
+      "id": "pizza",
+      "nombre": "Pizza",
+      "categoria": "Comida Rapida",
+      "precio": 40,
+      "hambre": 35.0,
+      "salud": -4.0,
+      "diversion": 6.0,
+      "energia": 3.0,
+      "exp": 5,
+      "tipo": "rapida",
+      "imagen": "pizza.png"
+    },
+    {
+      "id": "papas_fritas",
+      "nombre": "Papas fritas",
+      "categoria": "Comida Rapida",
+      "precio": 25,
+      "hambre": 26.0,
+      "salud": -2.0,
+      "diversion": 4.0,
+      "energia": 2.0,
+      "exp": 4,
+      "tipo": "rapida",
+      "imagen": "papas_fritas.png"
+    },
+    {
+      "id": "taco",
+      "nombre": "Taco",
+      "categoria": "Comida Rapida",
+      "precio": 30,
+      "hambre": 29.0,
+      "salud": -2.0,
+      "diversion": 5.0,
+      "energia": 4.0,
+      "exp": 5,
+      "tipo": "rapida",
+      "imagen": "taco.png"
+    },
+    {
+      "id": "burrito",
+      "nombre": "Burrito",
+      "categoria": "Comida Rapida",
+      "precio": 38,
+      "hambre": 34.0,
+      "salud": -3.0,
+      "diversion": 5.0,
+      "energia": 5.0,
+      "exp": 6,
+      "tipo": "rapida",
+      "imagen": "burrito.png"
+    },
+    {
+      "id": "pastel",
+      "nombre": "Pastel",
+      "categoria": "Postres",
+      "precio": 28,
+      "hambre": 8.0,
+      "salud": -1.0,
+      "diversion": 22.0,
+      "energia": 4.0,
+      "exp": 6,
+      "tipo": "postre",
+      "imagen": "pastel.png"
+    },
+    {
+      "id": "helado",
+      "nombre": "Helado",
+      "categoria": "Postres",
+      "precio": 22,
+      "hambre": 6.0,
+      "salud": 0.0,
+      "diversion": 18.0,
+      "energia": 2.0,
+      "exp": 5,
+      "tipo": "postre",
+      "imagen": "helado.png"
+    },
+    {
+      "id": "dona",
+      "nombre": "Dona",
+      "categoria": "Postres",
+      "precio": 20,
+      "hambre": 7.0,
+      "salud": -1.0,
+      "diversion": 16.0,
+      "energia": 3.0,
+      "exp": 5,
+      "tipo": "postre",
+      "imagen": "dona.png"
+    },
+    {
+      "id": "agua",
+      "nombre": "Agua",
+      "categoria": "Bebidas",
+      "precio": 10,
+      "hambre": 4.0,
+      "salud": 12.0,
+      "diversion": 1.0,
+      "energia": 4.0,
+      "exp": 6,
+      "tipo": "agua",
+      "imagen": "agua.png"
+    },
+    {
+      "id": "jugo",
+      "nombre": "Jugo",
+      "categoria": "Bebidas",
+      "precio": 18,
+      "hambre": 9.0,
+      "salud": 7.0,
+      "diversion": 7.0,
+      "energia": 7.0,
+      "exp": 7,
+      "tipo": "jugo",
+      "imagen": "jugo.png"
+    },
+    {
+      "id": "cafe_refresco",
+      "nombre": "Refresco/Cafe",
+      "categoria": "Bebidas",
+      "precio": 24,
+      "hambre": 5.0,
+      "salud": -2.0,
+      "diversion": 6.0,
+      "energia": 18.0,
+      "exp": 5,
+      "tipo": "cafe",
+      "imagen": "cafe_refresco.png"
+    }
+  ],
+  "pociones": [
+    {
+      "id": "pocion_salud",
+      "nombre": "Pocion Salud",
+      "categoria": "Pociones",
+      "precio": 30,
+      "efecto_barra": "salud",
+      "cantidad_efecto": 35.0,
+      "exp": 10,
+      "oculta": false,
+      "imagen": "pocion_salud.png"
+    },
+    {
+      "id": "pocion_energia",
+      "nombre": "Pocion Energia",
+      "categoria": "Pociones",
+      "precio": 35,
+      "efecto_barra": "energia",
+      "cantidad_efecto": 40.0,
+      "exp": 10,
+      "oculta": false,
+      "imagen": "pocion_energia.png"
+    },
+    {
+      "id": "pocion_felicidad",
+      "nombre": "Pocion Felicidad",
+      "categoria": "Pociones",
+      "precio": 40,
+      "efecto_barra": "diversion",
+      "cantidad_efecto": 38.0,
+      "exp": 12,
+      "oculta": false,
+      "imagen": "pocion_felicidad.png"
+    },
+    {
+      "id": "pocion_oculta",
+      "nombre": "Veneno Matador",
+      "nombre_secreto": "???",
+      "categoria": "Pociones",
+      "precio": 199,
+      "efecto_barra": "ninguna",
+      "cantidad_efecto": 0.0,
+      "exp": 0,
+      "oculta": true,
+      "imagen": "pocion_oculta.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "clasico",
+      "nombre": "Bizonte Clasico",
+      "precio": 0,
+      "imagen": "skin_clasico.png"
+    },
+    {
+      "id": "bosque",
+      "nombre": "Skin Bosque",
+      "precio": 30,
+      "imagen": "skin_bosque.png"
+    },
+    {
+      "id": "dorado",
+      "nombre": "Skin Dorado",
+      "precio": 50,
+      "imagen": "skin_dorado.png"
+    }
+  ]
+}
